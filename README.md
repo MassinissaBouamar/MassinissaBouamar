@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="profile-banner.jpg" width="100%" alt="A river winding through a green valley beneath a bright blue sky" />
+</p>
+
 <div align="center">
   <h1>Hi 👋, I'm Massinissa</h1>
   <h3>AI Engineering Student · Applied Mathematics & Computer Science</h3>
